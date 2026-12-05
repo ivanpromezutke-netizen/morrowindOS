@@ -11,6 +11,12 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/ivanpromezutke-netizen/morrowindOS/releases">
+    <img src="https://img.shields.io/badge/DOWNLOAD-MORROWINDOS-B89B72?style=for-the-badge&logo=github&logoColor=white" alt="Download MorrowindOS">
+  </a>
+</p>
+
+<p align="center">
   <img src="https://img.shields.io/badge/Linux%20Mint-22.3-87CF3E?style=for-the-badge" alt="Linux Mint 22.3">
   <img src="https://img.shields.io/badge/Cinnamon-6.6-B89B72?style=for-the-badge" alt="Cinnamon 6.6">
   <img src="https://img.shields.io/badge/Design-Liquid%20Glass-7295B2?style=for-the-badge" alt="Liquid Glass">
