@@ -1,11 +1,19 @@
-# MorrowindOS
-### Ashlands Edition
+<h1 align="center">MorrowindOS</h1>
 
-*Ancient atmosphere. Modern technology. Absolute freedom.*
-![Linux Mint](https://img.shields.io/badge/Linux%20Mint-22.3-87CF3E?style=for-the-badge)
-![Cinnamon](https://img.shields.io/badge/Cinnamon-6.6-B89B72?style=for-the-badge)
-![Liquid Glass](https://img.shields.io/badge/Design-Liquid%20Glass-7295B2?style=for-the-badge)
-![Status](https://img.shields.io/badge/Status-Alpha-D4A056?style=for-the-badge)
+<h3 align="center">— Ashlands Edition —</h3>
+
+<p align="center">
+  <i>Ancient atmosphere. Modern technology. Absolute freedom.</i>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Linux%20Mint-22.3-87CF3E?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Cinnamon-6.6-B89B72?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Design-Liquid%20Glass-7295B2?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Status-Alpha-D4A056?style=for-the-badge">
+</p>
+
+---
 
 ## Desktop Preview
 
