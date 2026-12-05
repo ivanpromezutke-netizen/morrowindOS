@@ -2,6 +2,11 @@
 ### Ashlands Edition
 
 *Ancient atmosphere. Modern technology. Absolute freedom.*
+![Linux Mint](https://img.shields.io/badge/Linux%20Mint-22.3-87CF3E?style=for-the-badge)
+![Cinnamon](https://img.shields.io/badge/Cinnamon-6.6-B89B72?style=for-the-badge)
+![Liquid Glass](https://img.shields.io/badge/Design-Liquid%20Glass-7295B2?style=for-the-badge)
+![Status](https://img.shields.io/badge/Status-Alpha-D4A056?style=for-the-badge)
+
 ## Desktop Preview
 
 ![MorrowindOS — Ashlands Edition](screenshots/ashlands-01-desktop.png)
