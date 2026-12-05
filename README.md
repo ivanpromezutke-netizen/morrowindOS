@@ -2,6 +2,9 @@
 ### Ashlands Edition
 
 *Ancient atmosphere. Modern technology. Absolute freedom.*
+## Desktop Preview
+
+![MorrowindOS Desktop](screenshots/desktop.png)
 
 ---
 
@@ -97,6 +100,13 @@ The goal is not to imitate another operating system, but to create something wit
 MorrowindOS is currently an experimental desktop customization project under active development.
 
 Features, installation methods, and supported configurations may change as the project evolves.
+## Screenshots
+
+| Developer Terminal | Liquid Glass Interface |
+|:---:|:---:|
+| ![](screenshots/terminal.png) | ![](screenshots/liquid-glass.png) |
+| **Application Launcher** | **Media Controls** |
+| ![](screenshots/applications.png) | ![](screenshots/media-player.png) |
 
 ## Acknowledgements
 
