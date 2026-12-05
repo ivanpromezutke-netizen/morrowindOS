@@ -4,7 +4,7 @@
 *Ancient atmosphere. Modern technology. Absolute freedom.*
 ## Desktop Preview
 
-![MorrowindOS Desktop](screenshots/desktop.png)
+![MorrowindOS — Ashlands Edition](screenshots/ashlands-01-desktop.png)
 
 ---
 
@@ -102,11 +102,13 @@ MorrowindOS is currently an experimental desktop customization project under act
 Features, installation methods, and supported configurations may change as the project evolves.
 ## Screenshots
 
-| Developer Terminal | Liquid Glass Interface |
+| Application Launcher | Liquid Glass Volume Control |
 |:---:|:---:|
-| ![](screenshots/terminal.png) | ![](screenshots/liquid-glass.png) |
-| **Application Launcher** | **Media Controls** |
-| ![](screenshots/applications.png) | ![](screenshots/media-player.png) |
+| ![Application Menu](screenshots/ashlands-02-app-menu.png) | ![Volume Control](screenshots/ashlands-03-volume.png) |
+
+### Integrated Media Panel
+
+![Media Panel](screenshots/ashlands-04-media-panel.png)
 
 ## Acknowledgements
 
