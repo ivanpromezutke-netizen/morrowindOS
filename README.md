@@ -144,11 +144,11 @@ Features, visual components, installation steps, and compatibility may change as
 - [x] Publish first screenshots
 - [x] Build project README
 - [x] Add branding assets
-- [ ] Prepare installation scripts
-- [ ] Add backup / restore workflow
-- [ ] Publish first downloadable alpha release
-- [ ] Improve documentation
-- [ ] Test on a clean Linux Mint installation
+- [x] Prepare installation scripts
+- [x] Add backup / restore workflow
+- [x] Publish first downloadable alpha release
+- [x] Improve documentation
+- [x] Test on a clean Linux Mint installation
 
 ---
 
