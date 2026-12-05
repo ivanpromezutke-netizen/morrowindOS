@@ -1,136 +1,169 @@
+<p align="center">
+  <img src="assets/brand/morrowindos-logo.png" width="120" alt="MorrowindOS Logo">
+</p>
+
 <h1 align="center">MorrowindOS</h1>
 
-<h3 align="center">— Ashlands Edition —</h3>
+<h3 align="center">Ashlands Edition</h3>
 
 <p align="center">
   <i>Ancient atmosphere. Modern technology. Absolute freedom.</i>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Linux%20Mint-22.3-87CF3E?style=for-the-badge">
-  <img src="https://img.shields.io/badge/Cinnamon-6.6-B89B72?style=for-the-badge">
-  <img src="https://img.shields.io/badge/Design-Liquid%20Glass-7295B2?style=for-the-badge">
-  <img src="https://img.shields.io/badge/Status-Alpha-D4A056?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Linux%20Mint-22.3-87CF3E?style=for-the-badge" alt="Linux Mint 22.3">
+  <img src="https://img.shields.io/badge/Cinnamon-6.6-B89B72?style=for-the-badge" alt="Cinnamon 6.6">
+  <img src="https://img.shields.io/badge/Design-Liquid%20Glass-7295B2?style=for-the-badge" alt="Liquid Glass">
+  <img src="https://img.shields.io/badge/Status-Alpha-D4A056?style=for-the-badge" alt="Status Alpha">
 </p>
 
----
-
-## Desktop Preview
-
-![MorrowindOS — Ashlands Edition](screenshots/ashlands-01-desktop.png)
+<p align="center">
+  <img src="assets/brand/morrowindos-banner.png" alt="MorrowindOS Banner">
+</p>
 
 ---
 
 ## About
 
-**MorrowindOS** is a customized Linux desktop experience built upon Linux Mint and the Cinnamon desktop environment.
+**MorrowindOS** is a customized Linux desktop experience built on **Linux Mint** and the **Cinnamon desktop environment**.
 
-Inspired by the mysterious landscapes, ancient architecture, and timeless atmosphere of The Elder Scrolls III: Morrowind, this project brings together the aesthetics of a fantasy world and the functionality of a modern developer workstation.
+Inspired by the mysterious landscapes, ancient architecture, and timeless atmosphere of **The Elder Scrolls III: Morrowind**, this project combines a dark fantasy aesthetic with the functionality of a modern developer workstation.
 
-MorrowindOS is not a standalone Linux distribution. It is a vision of what a personalized Linux desktop can become when creativity, engineering, and freedom meet.
+MorrowindOS is **not a standalone Linux distribution**. It is a personalized desktop concept focused on:
 
-## Design Philosophy
-
-The project is built around five fundamental principles:
-
-- **Atmosphere** — a distinctive visual identity inspired by the world of Morrowind.
-- **Transparency** — immersive glass surfaces, dynamic background blur, and subtle reflections.
-- **Fluidity** — smooth, natural, and unobtrusive animations.
-- **Productivity** — a functional workspace designed for developers, creators, and power users.
-- **Freedom** — complete control over the appearance and behavior of your desktop.
-
-## Features
-
-### Liquid Glass Interface
-
-A modern visual language combining translucent surfaces, background blur, light refraction, soft shadows, and rounded elements.
-
-### Atmospheric Visual Identity
-
-Earthy colors, dark graphite tones, warm accents, and fantasy-inspired environments create a unique desktop atmosphere without sacrificing readability.
-
-### Fluid Window Management
-
-Simple and responsive window animations designed to make everyday interactions feel natural rather than distracting.
-
-### Floating Application Dock
-
-A translucent application dock featuring dynamic icon scaling, smooth transitions, and convenient application management.
-
-### Integrated Media Experience
-
-A unified media control interface designed to display playback controls, track information, artist names, and playback sources.
-
-### Three-Dimensional Workspaces
-
-Interactive workspace transitions and four dedicated environments:
-
-- **Development** — programming and software engineering.
-- **Research** — artificial intelligence, documentation, and learning.
-- **Office** — documents, spreadsheets, and productivity.
-- **Personal** — entertainment, communication, and everyday activities.
-
-### Developer-Oriented Environment
-
-Designed for modern software development, terminal-based workflows, AI engineering, and multitasking.
-
-## Technology Stack
-
-- Linux Mint
-- Cinnamon Desktop Environment
-- JavaScript
-- CSS
-- Bash
-- Zsh
-- GSettings and Dconf
-- MPRIS
-- Cinnamon Spices
-
-## Inspiration
-
-MorrowindOS draws inspiration from several different worlds:
-
-- **The Elder Scrolls III: Morrowind** — atmosphere, mystery, architecture, and artistic identity.
-- **Apple Liquid Glass** — transparency, optical depth, and modern interface design.
-- **Linux Ricing Community** — creativity, experimentation, and unrestricted customization.
-- **Unix Philosophy** — modularity, simplicity, and user control.
-
-The goal is not to imitate another operating system, but to create something with its own personality.
-
-## Project Goals
-
-- A unified and recognizable visual identity.
-- Responsive desktop interactions.
-- Minimal unnecessary resource consumption.
-- Automated installation and configuration.
-- Reliable backup and restoration.
-- Modular and maintainable components.
-- Detailed documentation.
-- Community-driven development.
-
-## Development Status
-
-MorrowindOS is currently an experimental desktop customization project under active development.
-
-Features, installation methods, and supported configurations may change as the project evolves.
-## Screenshots
-
-| Application Launcher | Liquid Glass Volume Control |
-|:---:|:---:|
-| ![Application Menu](screenshots/ashlands-02-app-menu.png) | ![Volume Control](screenshots/ashlands-03-volume.png) |
-
-### Integrated Media Panel
-
-![Media Panel](screenshots/ashlands-04-media-panel.png)
-
-## Acknowledgements
-
-Special thanks to the Linux Mint team, Cinnamon developers, Cinnamon Spices contributors, the Linux customization community, and the developers of the tools and extensions that make this project possible.
-
-MorrowindOS is an independent fan-inspired project and is not affiliated with Bethesda Softworks, ZeniMax Media, or Apple.
+- atmospheric visual identity;
+- translucent interfaces and Liquid Glass effects;
+- smooth and simple animations;
+- productivity and workspace organization;
+- Linux customization freedom.
 
 ---
 
-*Your desktop. Your rules. Your world.*
+## Design Philosophy
 
-**Welcome to MorrowindOS.**
+MorrowindOS is built around five core principles:
+
+- **Atmosphere** — a desktop that feels immersive and memorable;
+- **Transparency** — blur, depth, glass, and subtle visual layering;
+- **Fluidity** — animations that are smooth, simple, and unobtrusive;
+- **Productivity** — a real workstation, not just a visual demo;
+- **Freedom** — full control over desktop behavior and appearance.
+
+---
+
+## Features
+
+- **Morrowind-inspired aesthetic**
+- **Liquid Glass panels and interface elements**
+- **Floating application dock**
+- **Smooth window animations**
+- **Integrated media controls**
+- **Customized Cinnamon desktop**
+- **Developer-oriented workspace**
+- **Multi-workspace organization**
+
+---
+
+## Desktop Preview
+
+<p align="center">
+  <img src="screenshots/ashlands-github-desktop.png" alt="MorrowindOS Desktop Preview">
+</p>
+
+---
+
+## Screenshots
+
+### Application Launcher
+
+<p align="center">
+  <img src="screenshots/ashlands-github-app-menu.png" alt="MorrowindOS Application Launcher">
+</p>
+
+### Top Panel / Media Integration
+
+<p align="center">
+  <img src="screenshots/ashlands-github-panel.png" alt="MorrowindOS Top Panel">
+</p>
+
+### Volume / Liquid Glass Controls
+
+<p align="center">
+  <img src="screenshots/ashlands-github-volume.png" alt="MorrowindOS Volume Control">
+</p>
+
+---
+
+## Branding
+
+<p align="center">
+  <img src="assets/brand/morrowindos-emblem.png" width="90" alt="MorrowindOS Emblem">
+</p>
+
+MorrowindOS branding is inspired by:
+
+- the ashlands and ancient atmosphere of **Morrowind**;
+- bronze / gold fantasy symbolism;
+- minimalist modern UI presentation;
+- a fusion of old-world mysticism and modern desktop engineering.
+
+---
+
+## Tech Stack
+
+- **Linux Mint 22.3**
+- **Cinnamon 6.6.9**
+- **X11**
+- **JavaScript**
+- **CSS**
+- **Bash**
+- **Zsh**
+- **GSettings / Dconf**
+- **MPRIS**
+- **Cinnamon Spices**
+
+---
+
+## Project Status
+
+MorrowindOS is currently an **experimental alpha project**.
+
+Features, visual components, installation steps, and compatibility may change as development continues.
+
+---
+
+## Roadmap
+
+- [x] Create initial visual identity
+- [x] Publish first screenshots
+- [x] Build project README
+- [x] Add branding assets
+- [ ] Prepare installation scripts
+- [ ] Add backup / restore workflow
+- [ ] Publish first downloadable alpha release
+- [ ] Improve documentation
+- [ ] Test on a clean Linux Mint installation
+
+---
+
+## Acknowledgements
+
+Special thanks to:
+
+- the **Linux Mint** team;
+- **Cinnamon** developers;
+- **Cinnamon Spices** contributors;
+- the Linux customization community;
+- the tools and extensions that make this project possible.
+
+MorrowindOS is an independent fan-inspired project and is **not affiliated with Bethesda Softworks, ZeniMax Media, or Apple**.
+
+---
+
+<p align="center">
+  <b>Your desktop. Your rules. Your world.</b>
+</p>
+
+<p align="center">
+  Welcome to <b>MorrowindOS</b>.
+</p>
